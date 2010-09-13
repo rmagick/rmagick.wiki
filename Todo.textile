@@ -8,12 +8,16 @@ h2. Goals
 *** goals/tasks
 * Make installer break less
 * Improve Memory usage
+* Remove RMagick 1
 
 h2. Tasks
 
 * Installer tasks
 ** Switch to Rake
 * Website tasks
+** Remove RMagick 1
+*** Remove references to it (or don't add them to new version of site?)
+*** After that, remove downloads from rubyforge
 ** New overview
 *** Should be generated with the documentation e.g. Doxygen/RDoc/?
 ** Old website docs section needs to be merged into chosen documentation
