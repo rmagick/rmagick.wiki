@@ -22,3 +22,5 @@ You also have to make sure of two other things:
 If ImageMagick isn't first in your system path, you'll get an "Invalid drive specification" error when extconf.rb tries to identify the ImageMagick version.
 
 All that said, I've experienced failures to build with some version pairings of rmagick and ImageMagick. I was able to get ImageMagick 6.7.7 and rmagick 2.13.1 to build together on both Windows 7 and Server 2003.
+
+Find archived versions of ImageMagick here http://mhonarc.veidrodis.com/image_magick/binaries/
