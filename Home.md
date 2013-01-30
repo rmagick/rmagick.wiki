@@ -1,29 +1,58 @@
 Welcome to the rmagick wiki!
 
+
+
 ## Installing on Windows
 
-You can get rmagick to compile on Windows with the command:
+1. Install ImageMagick binary version: http://www.imagemagick.org/script/binary-releases.php#windows . The last known version to work is 6.7.9.9. Find archived versions of ImageMagick here http://mhonarc.veidrodis.com/image_magick/binaries/ . If you try a newer version such as 6.8, you will get compile errors such as http://pastebin.com/j4vM5kLa .
 
-    gem install rmagick -- '--with-opt-dir="[path to ImageMagick]"'
+2. ImageMagick must be installed with the development headers option (install lib and include directories)
+   ![Header files](http://i.imgur.com/rYNoK8d.png)  
 
-There are three noteworthy things about this command:
+3. Set ImageMagick to be first in your system path:
 
-1. There's a double-dash separating "rmagick" and the --with-opt-dir option
-2. The --with-opt-dir option is surrounded by single-quotes
-3. The path to the ImageMagick directory is surrounded by double-quotes
+        path=c:\RailsInstaller\ImageMagick-6.7.9-Q8;%path%
+
+  If ImageMagick isn't first in your system path, you'll get an "Invalid drive specification" error when   extconf.rb tries to identify the ImageMagick version.
+
+4. Ensure you have a compiler on your command line, such as MingW in DevKit (which comes packaged with RailsInstaller.org).
+
+5. Install the rmagick gem. You can get rmagick to compile on Windows with the command:
+
+        gem install rmagick -- '--with-opt-dir="[path to ImageMagick]"'
+
+  There are three noteworthy things about this command:
+
+  5.1. There's a double-dash separating "rmagick" and the --with-opt-dir option
+
+  5.2. The --with-opt-dir option is surrounded by single-quotes
+
+  5.3. The path to the ImageMagick directory is surrounded by double-quotes
 
 You can have spaces in the path to the ImageMagick directory if you use this syntax.  I think the path also doesn't care about forward or backward slashes, but I use backslashes.
 
-You also have to make sure of two other things:
+All that said, I've experienced failures to build with some version pairings of rmagick and ImageMagick. I was able to get ImageMagick 6.7.7 and rmagick 2.13.1 to build together on both Windows 7 and Server 2003. Below is a transcript building ImageMagick 6.7.9 and rmagick 2.13.1 on Windows XP:
 
-1. ImageMagick was installed with the development headers option (installs lib and include directories)
-2. ImageMagick is first in your system path
+    C:\Sites>gem install rmagick -- '--with-opt-dir="c:\RailsInstaller\ImageMagick-6.7.9-Q8"'
+    Temporarily enhancing PATH to include DevKit...
+    Building native extensions.  This could take a while...
+    Successfully installed rmagick-2.13.1
+    1 gem installed
+    Installing ri documentation for rmagick-2.13.1...
+    Installing RDoc documentation for rmagick-2.13.1...
 
-If ImageMagick isn't first in your system path, you'll get an "Invalid drive specification" error when extconf.rb tries to identify the ImageMagick version.
 
-All that said, I've experienced failures to build with some version pairings of rmagick and ImageMagick. I was able to get ImageMagick 6.7.7 and rmagick 2.13.1 to build together on both Windows 7 and Server 2003.
+## Installing on Cygwin (Windows)
 
-Find archived versions of ImageMagick here http://mhonarc.veidrodis.com/image_magick/binaries/
+1. Run setup.exe. 
+2. Select ImageMagick and libMagick-devel (for the header files).
+3. Run `gem install rmagick`
 
-Don't forget to select header files and libraries:  
-![Header files](http://i.imgur.com/rYNoK8d.png)  
+Example: 
+
+        $ gem install rmagick
+        Fetching: rmagick-2.13.1.gem (100%)
+        Building native extensions.  This could take a while...
+        Successfully installed rmagick-2.13.1
+        1 gem installed
+
