@@ -29,7 +29,10 @@ Welcome to the rmagick wiki!
 
   5.3. The path to the ImageMagick directory is surrounded by double-quotes
 
-You can have spaces in the path to the ImageMagick directory if you use this syntax.  I think the path also doesn't care about forward or backward slashes, but I use backslashes.
+  You can have spaces in the path to the ImageMagick directory if you use this syntax.  I think the path also doesn't care about forward or backward slashes, but I use backslashes.
+
+6. Edit C:\RailsInstaller\Ruby1.9.3\setup_environment.bat to include the path to ImageMagic, line 25:
+   ```SET PATH=c:\RailsInstaller\ImageMagick-6.7.9-Q8;...```
 
 All that said, I've experienced failures to build with some version pairings of rmagick and ImageMagick. I was able to get ImageMagick 6.7.7 and rmagick 2.13.1 to build together on both Windows 7 and Server 2003. Below is a transcript building ImageMagick 6.7.9 and rmagick 2.13.1 on Windows XP:
 
@@ -55,4 +58,3 @@ Example:
         Building native extensions.  This could take a while...
         Successfully installed rmagick-2.13.1
         1 gem installed
-
