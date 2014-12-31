@@ -1,9 +1,9 @@
-1. Install ImageMagick binary version: http://www.imagemagick.org/script/binary-releases.php#windows . The last known version to work is 6.7.9.9. Find archived versions of ImageMagick here http://www.imagemagick.org/download/windows/releases/ . If you try a newer version such as 6.8, you will get compile errors such as http://pastebin.com/j4vM5kLa . If you don't want to compile it from source, you can find legacy binary versions at http://ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/. 
+**1. Install ImageMagick binary version: http://www.imagemagick.org/script/binary-releases.php#windows .** The last known version to work is 6.7.9.9. Find archived versions of ImageMagick here http://www.imagemagick.org/download/windows/releases/ . If you try a newer version such as 6.8, you will get compile errors such as http://pastebin.com/j4vM5kLa . If you don't want to compile it from source, you can find legacy binary versions at http://## ftp.sunet.se/pub/multimedia/graphics/ImageMagick/binaries/. 
 
 2. ImageMagick must be installed with the development headers option (install lib and include directories)
    ![Header files](http://i.imgur.com/rYNoK8d.png)  
 
-3. Set ImageMagick to be first in your system path:
+3.#  Set ImageMagick#  to be first in your system path:
 
         path=c:\RailsInstaller\ImageMagick-6.7.9-Q8;%path%
 
