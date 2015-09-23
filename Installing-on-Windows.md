@@ -12,6 +12,13 @@ for Ruby x64:
 for Ruby x86(32-bit):
 - ImageMagick-\*-Q\*-x86-dll.exe (e.g. ImageMagick-6.9.1-3-Q16-x86-dll.exe)
 
+## Setting Path
+
+```bat
+set CPATH=d:\ImageMagick-6.5.6-Q8\include
+set LIBRARY_PATH=d:\ImageMagick-6.5.6-Q8\lib
+```
+
 ### Install ImageMagick
 ImageMagick must be installed with the development headers option and the system path option.
 
