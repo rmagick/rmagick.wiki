@@ -2,7 +2,7 @@
 ## Installing on Cygwin (Windows)
 
 1. Run setup.exe. 
-2. Select ImageMagick and libMagick-devel (for the header files).
+2. Select ImageMagick and libMagick-devel (for the header files), and pkg-config for config.
 3. Run `gem install rmagick`
 
 Example: 
