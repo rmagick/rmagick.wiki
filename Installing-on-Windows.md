@@ -3,7 +3,7 @@
 
 ## Install ImageMagick
 ### Download ImageMagick binary
-from http://www.imagemagick.org/script/binary-releases.php#windows  
+from http://www.imagemagick.org/script/download.php#windows
 (legacy binaries: https://www.imagemagick.org/download/binaries/)
 
 for Ruby x64:
