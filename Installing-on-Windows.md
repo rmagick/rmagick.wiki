@@ -19,7 +19,7 @@ Both options are checked:
 - Add application directory to your system path
 - Install development headers and libraries for C and C++
 
-![imagemagick_install](https://user-images.githubusercontent.com/199156/77183472-b72cbd00-6b11-11ea-8b9a-247bc1f9d8b1.png)
+<img src="https://user-images.githubusercontent.com/199156/77183472-b72cbd00-6b11-11ea-8b9a-247bc1f9d8b1.png" width="50%">
 
 ## Setting Path
 
