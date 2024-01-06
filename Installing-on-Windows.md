@@ -1,0 +1,1 @@
+See https://github.com/rmagick/rmagick?tab=readme-ov-file#windows
